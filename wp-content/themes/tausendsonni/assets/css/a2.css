@@ -1165,6 +1165,15 @@ h1 {
 	white-space: normal;
 }
 
+.hoerbuehne .hoerbuehne__intro {
+	max-width: 60ch;
+	margin: 6px 0 0;
+	font-size: var(--wp--preset--font-size--medium);
+	line-height: 1.6;
+	color: var(--wp--preset--color--muted);
+	white-space: normal;
+}
+
 .hoerbuehne .waveform-track {
 	grid-area: track;
 	align-items: center;
