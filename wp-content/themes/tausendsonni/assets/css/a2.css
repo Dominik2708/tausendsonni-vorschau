@@ -49,7 +49,7 @@ a {
 }
 
 .site-header .wp-block-site-logo img {
-	height: 58px;
+	height: 104px;
 	width: auto;
 }
 
@@ -122,7 +122,7 @@ nav.site-header__nav {
 	}
 
 	.site-header .wp-block-site-logo img {
-		height: 44px;
+		height: 68px;
 	}
 }
 
@@ -132,7 +132,7 @@ nav.site-header__nav {
 }
 
 .menu-overlay .wp-block-site-logo img {
-	height: 36px;
+	height: 60px;
 	width: auto;
 }
 
